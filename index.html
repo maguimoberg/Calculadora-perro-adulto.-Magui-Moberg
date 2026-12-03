@@ -152,6 +152,13 @@
 
         .res-line { display: flex; justify-content: space-between; margin-bottom: 15px; font-size: 1.1em; align-items: center; }
         .highlight { color: var(--dogfy-orange); font-weight: 800; font-size: 1.5em; }
+
+        .gramaje-aclaracion {
+            margin-top: 4px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            color: #f3f4f6;
+        }
         
         .avg-kcal-box {
             margin-top: 20px;
@@ -314,7 +321,8 @@
             <div class="res-line"><span id="labelDer">DER</span> <span id="der">0 Kcal</span></div>
             <hr style="border: 0; border-top: 1px solid #555; margin: 20px 0;">
             <div class="res-line"><span>Gramos de Dogfy que cubren el RER</span> <span id="grRer">0 g</span></div>
-            <div class="res-line"><span id="labelGrDer">Gramos de Dogfy que cubren el DER</span> <span class="highlight" id="grDer">0 g</span></div>
+            <div class="res-line" style="margin-bottom: 6px;"><span>Gramos de Dogfy que cubren el DER</span> <span class="highlight" id="grDer">0 g</span></div>
+            <div class="gramaje-aclaracion">Cálculo de gramaje realizado en base al peso actual cargado.</div>
             
             <div class="avg-kcal-box">
                 <div class="res-line" style="margin-bottom: 0;">
